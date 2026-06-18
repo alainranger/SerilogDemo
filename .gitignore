@@ -15,9 +15,9 @@ obj/
 # OS files
 .DS_Store
 
-# Logs
-logs/
-*.log
+# Logs ne pas ignorer les logs de l'application. C'est une demo de logs
+# logs/
+# *.log
 
 # NuGet
 *.nupkg

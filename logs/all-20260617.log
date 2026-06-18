@@ -1,0 +1,30 @@
+2026-06-17 21:08:51.719 -04:00 [INF] (MacBook-Pro-M5-de-Alain/Production) [T:1] [Corr:] Application start {"Application":"SerilogDemoConsole"}
+2026-06-17 21:08:51.741 -04:00 [INF] (MacBook-Pro-M5-de-Alain/Production) [T:1] [Corr:] Processed {"Latitude":25,"Longitude":134} in 034 ms {"Application":"SerilogDemoConsole"}
+2026-06-17 21:08:51.742 -04:00 [INF] (MacBook-Pro-M5-de-Alain/Production) [T:1] [Corr:] Stringified payload System.Int32[] {"Application":"SerilogDemoConsole"}
+2026-06-17 21:08:51.742 -04:00 [DBG] (MacBook-Pro-M5-de-Alain/Production) [T:1] [Corr:eb153041-9dc1-44b7-8de7-8753343f5320] Sync started for 12 orders {"SourceContext":"Demo.OrderSync","Feature":"OrderSync","Application":"SerilogDemoConsole"}
+2026-06-17 21:08:51.743 -04:00 [ERR] (MacBook-Pro-M5-de-Alain/Production) [T:1] [Corr:eb153041-9dc1-44b7-8de7-8753343f5320] Order synchronization failed for 42 {"SourceContext":"Demo.OrderSync","Feature":"OrderSync","Application":"SerilogDemoConsole"}
+System.InvalidOperationException: Simulated business error
+   at Program.<<Main>$>g__SimulateBusinessFailure|0_2() in /Users/alainranger/sources/SerilogDemo/Program.cs:line 70
+   at Program.<<Main>$>g__RunDemoAsync|0_1() in /Users/alainranger/sources/SerilogDemo/Program.cs:line 55
+2026-06-17 21:08:51.745 -04:00 [WRN] (MacBook-Pro-M5-de-Alain/Production) [T:1] [Corr:eb153041-9dc1-44b7-8de7-8753343f5320] Retrying synchronization in 5 seconds {"SourceContext":"Demo.OrderSync","Feature":"OrderSync","Application":"SerilogDemoConsole"}
+2026-06-17 21:08:51.846 -04:00 [INF] (MacBook-Pro-M5-de-Alain/Production) [T:5] [Corr:] Application stop {"Application":"SerilogDemoConsole"}
+2026-06-17 21:09:35.579 -04:00 [INF] (MacBook-Pro-M5-de-Alain/Production) [T:1] [Corr:] Application start {"Application":"SerilogDemoConsole"}
+2026-06-17 21:09:35.605 -04:00 [INF] (MacBook-Pro-M5-de-Alain/Production) [T:1] [Corr:] Processed {"Latitude":25,"Longitude":134} in 034 ms {"Application":"SerilogDemoConsole"}
+2026-06-17 21:09:35.607 -04:00 [INF] (MacBook-Pro-M5-de-Alain/Production) [T:1] [Corr:] Stringified payload System.Int32[] {"Application":"SerilogDemoConsole"}
+2026-06-17 21:09:35.607 -04:00 [DBG] (MacBook-Pro-M5-de-Alain/Production) [T:1] [Corr:0edbd777-03d3-43b4-85d0-a4c8f3fbccf1] Sync started for 12 orders {"SourceContext":"Demo.OrderSync","Feature":"OrderSync","Application":"SerilogDemoConsole"}
+2026-06-17 21:09:35.608 -04:00 [ERR] (MacBook-Pro-M5-de-Alain/Production) [T:1] [Corr:0edbd777-03d3-43b4-85d0-a4c8f3fbccf1] Order synchronization failed for 42 {"SourceContext":"Demo.OrderSync","Feature":"OrderSync","Application":"SerilogDemoConsole"}
+System.InvalidOperationException: Simulated business error
+   at Program.<<Main>$>g__SimulateBusinessFailure|0_3() in /Users/alainranger/sources/SerilogDemo/Program.cs:line 74
+   at Program.<<Main>$>g__RunDemoAsync|0_2() in /Users/alainranger/sources/SerilogDemo/Program.cs:line 59
+2026-06-17 21:09:35.612 -04:00 [WRN] (MacBook-Pro-M5-de-Alain/Production) [T:1] [Corr:0edbd777-03d3-43b4-85d0-a4c8f3fbccf1] Retrying synchronization in 5 seconds {"SourceContext":"Demo.OrderSync","Feature":"OrderSync","Application":"SerilogDemoConsole"}
+2026-06-17 21:09:35.714 -04:00 [INF] (MacBook-Pro-M5-de-Alain/Production) [T:5] [Corr:] Application stop {"Application":"SerilogDemoConsole"}
+2026-06-17 21:11:38.601 -04:00 [INF] (MacBook-Pro-M5-de-Alain/Production) [T:1] [Corr:] Application start {"Application":"SerilogDemoConsole"}
+2026-06-17 21:11:38.627 -04:00 [INF] (MacBook-Pro-M5-de-Alain/Production) [T:1] [Corr:] Processed {"Latitude":25,"Longitude":134} in 034 ms {"Application":"SerilogDemoConsole"}
+2026-06-17 21:11:38.628 -04:00 [INF] (MacBook-Pro-M5-de-Alain/Production) [T:1] [Corr:] Stringified payload System.Int32[] {"Application":"SerilogDemoConsole"}
+2026-06-17 21:11:38.629 -04:00 [DBG] (MacBook-Pro-M5-de-Alain/Production) [T:1] [Corr:0f49eef9-5d73-4bfc-9726-7675cdfd98a9] Sync started for 12 orders {"SourceContext":"Demo.OrderSync","Feature":"OrderSync","Application":"SerilogDemoConsole"}
+2026-06-17 21:11:38.629 -04:00 [ERR] (MacBook-Pro-M5-de-Alain/Production) [T:1] [Corr:0f49eef9-5d73-4bfc-9726-7675cdfd98a9] Order synchronization failed for 42 {"SourceContext":"Demo.OrderSync","Feature":"OrderSync","Application":"SerilogDemoConsole"}
+System.InvalidOperationException: Simulated business error
+   at Program.<<Main>$>g__SimulateBusinessFailure|0_3() in /Users/alainranger/sources/SerilogDemo/Program.cs:line 74
+   at Program.<<Main>$>g__RunDemoAsync|0_2() in /Users/alainranger/sources/SerilogDemo/Program.cs:line 59
+2026-06-17 21:11:38.633 -04:00 [WRN] (MacBook-Pro-M5-de-Alain/Production) [T:1] [Corr:0f49eef9-5d73-4bfc-9726-7675cdfd98a9] Retrying synchronization in 5 seconds {"SourceContext":"Demo.OrderSync","Feature":"OrderSync","Application":"SerilogDemoConsole"}
+2026-06-17 21:11:38.735 -04:00 [INF] (MacBook-Pro-M5-de-Alain/Production) [T:5] [Corr:] Application stop {"Application":"SerilogDemoConsole"}
